@@ -66,3 +66,6 @@ user guide: http://www.plosbiology.org/article/info:doi/10.1371/journal.pbio.100
 * Challenges in global health and development problems https://grandchallenges.org/#/map
 * Current state of the art of most used computer vision datasets: Who is the best at X? http://rodrigob.github.io/are_we_there_yet/build/
 * Automatic Non-rigid Histological Image Registration (ANHIR) challenge https://anhir.grand-challenge.org/
+## Related MCP resources
+
+- [ClinicalTrials.gov Biotech Studies MCP](https://mcpstamp.com/free-servers/clinicaltrials-gov-biotech-studies-mcp/) gives MCP clients zero-key search across ClinicalTrials.gov study protocols, conditions, and enrollment statuses.
